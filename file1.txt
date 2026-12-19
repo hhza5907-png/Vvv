@@ -1,0 +1,30 @@
+AndroidSpyApp/
+├── .github/
+│   └── workflows/
+│       └── android.yml
+├── app/
+│   ├── src/
+│   │   └── main/
+│   │       ├── java/com/secu
+│   │       │   ├── MainActivity.java
+│   │       │   ├── BackgroundService.java
+│   │       │   └── BootReceiver.java
+│   │       ├── res/
+│   │       │   ├── drawable/
+│   │       │   │   ├── ic_launcher_background.xml
+│   │       │   │   └── ic_notification.xml
+│   │       │   ├── mipmap-anydpi-v26/
+│   │       │   │   ├── ic_launcher.xml
+│   │       │   │   └── ic_launcher_round.xml
+│   │       │   ├── values/
+│   │       │   │   ├── colors.xml
+│   │       │   │   ├── strings.xml
+│   │       │   │   └── themes.xml
+│   │       │   └── xml/
+│   │       │       └── file_paths.xml
+│   │       └── AndroidManifest.xml
+│   └── build.gradle
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+└── local.properties
